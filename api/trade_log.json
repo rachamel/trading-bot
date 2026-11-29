@@ -1,5 +1,16 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "SOL-USD",
+   "dir": "SHORT",
+   "entry": 72.12999725341797,
+   "sl": 73.51749649047852,
+   "tp": 70.98780014038086,
+   "r_target": 0.823,
+   "opened_at": "2026-11-29 17:38:58.110825+00:00",
+   "risk_dollars": 500.0
+  }
+ ],
  "closed": [
   {
    "symbol": "DOT-USD",
