@@ -1,5 +1,16 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "XRP-USD",
+   "dir": "SHORT",
+   "entry": 0.957099974155426,
+   "sl": 0.9793749749660492,
+   "tp": 0.9386139988899231,
+   "r_target": 0.83,
+   "opened_at": "2026-12-01 10:38:42.797673+00:00",
+   "risk_dollars": 500.0
+  }
+ ],
  "closed": [
   {
    "symbol": "DOT-USD",
