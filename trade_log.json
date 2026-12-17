@@ -1,5 +1,16 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "AVAX-USD",
+   "dir": "SHORT",
+   "entry": 5.625,
+   "sl": 5.7778499841690065,
+   "tp": 5.549020013809204,
+   "r_target": 0.497,
+   "opened_at": "2026-12-17 00:51:09.124822+00:00",
+   "risk_dollars": 500.0
+  }
+ ],
  "closed": [
   {
    "symbol": "DOT-USD",
