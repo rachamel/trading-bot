@@ -1,5 +1,16 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "ETH-USD",
+   "dir": "SHORT",
+   "entry": 1578.6199951171875,
+   "sl": 1607.909002685547,
+   "tp": 1551.107607421875,
+   "r_target": 0.939,
+   "opened_at": "2026-12-30 11:44:09.480498+00:00",
+   "risk_dollars": 500.0
+  }
+ ],
  "closed": [
   {
    "symbol": "DOT-USD",
